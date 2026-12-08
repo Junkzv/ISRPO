@@ -1,0 +1,9 @@
+﻿# Временные файлы и сборки
+.vs/
+bin/
+obj/
+*.user
+*.suo
+*.log
+*.tmp
+__pycache__/
